@@ -1,0 +1,112 @@
+export const products = [
+  {
+    id: "1",
+    name: "Camiseta de Algodón Premium",
+    price: 29.99,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description: "Una camiseta suave y cómoda, perfecta para el uso diario. Hecha con 100% algodón orgánico.",
+    category: "Ropa",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+    sizes: ["S", "M", "L", "XL"],
+  },
+  {
+    id: "2",
+    name: "Auriculares Inalámbricos Pro",
+    price: 149.99,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description: "Experimenta un sonido inmersivo con cancelación de ruido activa y hasta 30 horas de batería.",
+    category: "Electrónica",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+  },
+  {
+    id: "3",
+    name: "Zapatillas Deportivas Ultraligeras",
+    price: 89.99,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description: "Diseñadas para el máximo rendimiento y comodidad, ideales para correr o entrenar.",
+    category: "Calzado",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+    sizes: ["38", "39", "40", "41", "42", "43", "44"],
+  },
+  {
+    id: "4",
+    name: "Mochila Urbana Impermeable",
+    price: 59.99,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description: "Protege tus pertenencias de la lluvia con esta mochila elegante y funcional.",
+    category: "Accesorios",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+  },
+  {
+    id: "5",
+    name: "Smartwatch Fitness Avanzado",
+    price: 199.99,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description: "Monitoriza tu actividad, ritmo cardíaco y sueño con este reloj inteligente de última generación.",
+    category: "Electrónica",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+  },
+  {
+    id: "6",
+    name: "Pantalones Vaqueros Slim Fit",
+    price: 49.99,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description: "Vaqueros modernos con un corte ajustado que realza tu figura. Disponibles en varios lavados.",
+    category: "Ropa",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+    sizes: ["28", "30", "32", "34", "36"],
+  },
+  {
+    id: "7",
+    name: "Libro: El Arte de la Programación",
+    price: 35.0,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description:
+      "Una guía esencial para desarrolladores de todos los niveles, cubriendo algoritmos y estructuras de datos.",
+    category: "Libros",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+  },
+  {
+    id: "8",
+    name: "Cafetera Espresso Automática",
+    price: 299.99,
+    imageUrl: "/placeholder.svg?height=400&width=400",
+    description: "Prepara tu café favorito con solo tocar un botón. Diseño elegante y fácil de limpiar.",
+    category: "Hogar",
+    additionalImages: [
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+      "/placeholder.svg?height=600&width=600",
+    ],
+  },
+]
+
+export const categories = ["Ropa", "Electrónica", "Calzado", "Accesorios", "Libros", "Hogar"]
